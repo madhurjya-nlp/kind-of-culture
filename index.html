@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kind of Culture - Working Prototype</title>
+    <meta
+      name="description"
+      content="A clickable prototype for Kind of Culture, a managed creative network for Northeast India."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <button class="brand" data-route="home" aria-label="Go to home">
+          <span class="brand-mark">KC</span>
+          <span>
+            <strong>Kind of Culture</strong>
+            <small>Managed creative network</small>
+          </span>
+        </button>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <button data-route="explore">Explore</button>
+          <button data-route="intake">Submit Project</button>
+          <button data-route="creator-onboarding">Apply</button>
+          <button data-route="business-dashboard">Dashboard</button>
+          <button data-route="admin">Admin</button>
+        </nav>
+
+        <button class="mobile-menu" id="menuButton" aria-label="Open menu">Menu</button>
+      </header>
+
+      <div class="mobile-panel" id="mobilePanel" aria-hidden="true">
+        <button data-route="explore">Explore</button>
+        <button data-route="intake">Submit Project</button>
+        <button data-route="creator-onboarding">Apply as Creator</button>
+        <button data-route="business-dashboard">Business Dashboard</button>
+        <button data-route="creator-dashboard">Creator Dashboard</button>
+        <button data-route="admin">Admin Workspace</button>
+      </div>
+
+      <main id="app" tabindex="-1"></main>
+
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </div>
+
+    <script src="./data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
